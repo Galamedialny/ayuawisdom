@@ -819,3 +819,14 @@ body{font-weight:400;letter-spacing:.005em}
 .partner-doctors .doctor-name{font-size:1.4rem}
 .partner-doctors .doctor-role{font-size:.68rem;letter-spacing:.12em;text-align:center}
 @media(max-width:700px){.partner-doctors .doctor-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.partner-doctors .doctor-name{font-size:1.15rem}}
+/* rýchlosť a prístupnosť (PageSpeed) */
+.eyebrow,.faq-teaser-label,.brand small,.doctor-role,.edu-doctors .eyebrow{color:#8a6834}
+.band-dark .eyebrow,.band-dark .faq-teaser-label,.band-dark small,.band-dark .doctor-role,.slide.band-dark .eyebrow,.vh-inner .eyebrow,.sp-services .eyebrow{color:#d4b67c}
+.faq-teaser-label{color:#7d5d2e}
+.proc-meta dt{color:#8a6834}
+.slider-dot{width:24px!important;height:24px!important;padding:0;border:0!important;border-radius:0!important;background:none!important;display:inline-grid;place-items:center}
+.slider-dot::before{content:"";display:block;width:10px;height:10px;border-radius:50%;border:1px solid var(--gold);transition:width .3s,background .2s}
+.slider-dot[aria-current="true"]{width:36px!important}
+.slider-dot[aria-current="true"]::before{width:28px;border-radius:6px;background:var(--gold)}
+.education-aside .eyebrow{color:#d4b67c}
+.proc-hero-text p em,.page-heading p em{color:#8a6834}
