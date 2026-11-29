@@ -830,3 +830,6 @@ body{font-weight:400;letter-spacing:.005em}
 .slider-dot[aria-current="true"]::before{width:28px;border-radius:6px;background:var(--gold)}
 .education-aside .eyebrow{color:#d4b67c}
 .proc-hero-text p em,.page-heading p em{color:#8a6834}
+/* Speed Index: prvá obrazovka sa zobrazí hneď, bez nábehových animácií */
+.js-anim main>section:first-child *,.hero-slider *{animation:none!important}
+.slide-media img,.slide.is-active .slide-media img{transform:none!important;transition:none!important}
